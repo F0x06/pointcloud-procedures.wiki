@@ -2,6 +2,16 @@
 
 Camera pointcloud procedures
 
+### Processing pipeline
+
+1. __pointcloud-dependencies__ : Dependencies checker
+2. __pointcloud-merge-lr__ : LEFT/RIGHT tiles merger
+3. __pointcloud-openmvg-list__ : lists.txt generator using [listOMVG](https://github.com/FoxelSA/listOMVG)
+4. __pointcloud-openmvg-matches__ : Keypoint matcher using [openMVG](https://github.com/baritone/openMVG)
+5. __pointcloud-openmvg-rig__ : Point cloud generator using [openMVG](https://github.com/baritone/openMVG)
+6. __pointcloud-densify-export__ : PMVS format exporter using [openMVG](https://github.com/baritone/openMVG)
+7. __pointcloud-densify__ : Pointcloud densifier using [pmvs](https://github.com/pmoulon/CMVS-PMVS)
+
 ## Dependencies
 
 pointcloud-procedures has been tested on Ubuntu 14.04 LTS and comes with the following package dependencies:
